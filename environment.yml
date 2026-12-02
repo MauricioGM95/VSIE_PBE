@@ -1,0 +1,15 @@
+name: vsie-bem
+channels:
+  - defaults
+dependencies:
+  - python=3.13.5
+  - jupyter
+  - matplotlib
+  - numpy=2.1.3
+  - numba=0.61.2
+  - pip=25.1
+  - plotly
+  - scipy=1.16.0
+  - pip:
+      - rtree==1.4.1
+      - trimesh==4.10.1
